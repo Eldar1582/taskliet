@@ -6,3 +6,21 @@ let difference = a - b;
 
 console.log(sum);
 console.log(difference);
+
+let title = "Название задачи";
+
+if (title === "") {
+    console.log("Названия задачи не указано")
+} else {
+    console.log("Название задачи", title);
+}
+
+let taks = 3;
+
+if (taks === 0) {
+    console.log("Список пуст");
+} else if(taks <= 3) {
+    console.log("Немного задач");
+} else {
+    console.log("Много задач");
+}
